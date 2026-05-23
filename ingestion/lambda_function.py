@@ -4,7 +4,7 @@ import urllib.request
 import datetime
 
 s3 = boto3.client('s3', region_name='us-east-1')
-BUCKET = 'retail-product-analytics'
+BUCKET = 'retail-product-analytics-YOUR_ACCOUNT_ID'
 API_KEY = 'YOUR_API_KEY'
 
 CATEGORIES = [
